@@ -1,4 +1,3 @@
-// simulate alert// 
 public class EmergencyManager {
     public void sendAlert(ContactManager contactManager) {
         if (contactManager.getContacts().isEmpty()) {
