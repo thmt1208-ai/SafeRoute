@@ -173,5 +173,5 @@ The current version serves as a working Java console prototype and a foundation 
 This version does not use real GPS tracking or send actual emergency notifications. The risk scoring system is intended for simulation only and is not designed for real-world safety decisions.
 
 ## Demo
-
 Video walkthrough link will be added after recording.
+[Watch the SafeRoute Video Walkthrough](https://youtu.be/WNDrBRJt60A?si=e2Z8aNTaLqF0RUsG)
